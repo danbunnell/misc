@@ -1,0 +1,8 @@
+node_modules/
+frames/
+*.onnx*
+*.wav
+[0-9]*.mp3
+.venv/
+built.html
+b.js

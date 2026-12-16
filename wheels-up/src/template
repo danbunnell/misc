@@ -1,0 +1,9 @@
+<!DOCTYPE html><meta charset=utf-8><meta name="viewport" content="width=device-width,initial-scale=1"><title>Wheels up! • Monster truck</title>
+<style>
+@font-face{font-family:Fun;src:url(data:font/woff2;base64,FONT)}
+*{box-sizing:border-box}body{margin:0}main{max-width:1100px;margin:auto;font:18px Fun,sans-serif;color:#17253c;container-type:inline-size}
+#stage{position:relative;overflow:hidden;border-radius:20px;background:radial-gradient(ellipse at 48% 53%,#fff6cb,#ffdb79 68%,#ffc455);touch-action:none;cursor:pointer}
+canvas{width:100%;display:block}
+#caption{position:absolute;top:3%;left:50%;transform:translateX(-50%);background:#fff9e5;border-radius:60px;padding:.4cqw 2.3cqw;white-space:nowrap;font-size:4.15cqw;pointer-events:none}
+</style>
+<main><div id="stage"><canvas id="view"></canvas><div id="caption"></div></div>CONTROLS</main><script>BUNDLE</script>

@@ -1,0 +1,23 @@
+<style>
+nav,section,button{display:flex;align-items:center;justify-content:center}
+nav{gap:2cqw;background:#19263f;border-radius:18px;padding:8px 12px;margin:8px 0;color:white;font-size:clamp(13px,2.5cqw,20px)}
+button{font:inherit;color:inherit;border:none;cursor:pointer;background:none;min-height:42px;border-radius:14px;gap:6px;padding:5px 8px;transition:transform .15s}
+button:active{transform:scale(.95)}button:hover{filter:brightness(1.07)}button:focus-visible{outline:3px solid #387ffc;outline-offset:2px}
+#play{background:#ffce52;color:#19263f;min-width:19%}
+svg{width:1.38em;height:1.38em;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+input{min-width:32px;flex:1;accent-color:#ffce52;cursor:pointer;height:36px;margin:0}
+section{gap:1.2cqw;padding-bottom:5px}
+section button{flex:1;background:#65e2cc;box-shadow:0 4px #25aa99;font-size:clamp(13px,2.65cqw,24px);padding:1.8cqw 0}
+#apart{background:#ffc35b;box-shadow:0 4px #e88c33}
+#look{background:#93ceff;box-shadow:0 4px #528fe6}
+#join{background:#ff9e87;box-shadow:0 4px #de675a}
+@container(max-width:560px){section button{flex-direction:column;gap:2px}section svg{width:26px;height:26px}#total{display:none}}
+</style>
+<nav><button id="play"></button><input id="seek" aria-label="Video time" type="range" min="0" max="42" step=".01" value="0"><span><span id="time">0:00</span><span id="total"> / 0:42</span></span><button id="sound" aria-label="Mute narration"></button></nav>
+<section>
+<button id="spin"><svg viewBox="0 0 24 24"><path d="M20 10A8 8 0 1 0 19 17M20 4v6h-6"/></svg>Spin!</button>
+<button id="apart"><svg viewBox="0 0 24 24"><path d="M3 12h18M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg>Take apart</button>
+<button id="look"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><circle cx="10" cy="10" r="2"/><path d="M15 15l6 6"/></svg>See balls</button>
+<button id="join"><svg viewBox="0 0 24 24"><path d="M2 12h7m-5-5 5 5-5 5M22 12h-7m5-5-5 5 5 5"/></svg>Put back</button>
+</section>
+<audio id="song" preload="auto" src="data:audio/mpeg;base64,TRACK"></audio>
